@@ -1,0 +1,153 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'poppins',sans-serif;
+}
+#navbar{
+    position:sticky;
+    top:0;
+    left: 0;
+    z-index: 100;
+    padding: .5rem 5rem;
+    box-shadow: 5px 5px 20px rgba(0, 0,0,.5);
+   background:black;
+}
+.navbar .navbar-brand img{
+    width: 100%;
+    height: 100%;
+   
+}
+
+.nav-link a{
+    color: rgb(198, 198, 201);
+    border-bottom: 1px solid transparent;
+}
+.nav-link:hover{
+    border-bottom: 1px solid white;
+
+}
+section{
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.carousel{
+    width: 100%;
+    height: 100%;
+    
+    background-size: cover;
+}
+.carousel .carousel-item img{
+    background-position: center;
+    min-height: 100vh;
+}
+.carousel .carousel-item h1{
+    color:gainsboro;
+    font-weight: 500;
+    font-size: 33px;
+    text-align: left;
+    margin-bottom: 522px;
+    
+}
+.carousel .carousel-item P{
+    color:rgb(237, 233, 233);
+    font-weight: 500;
+    font-size: 66px;
+   text-align: center;
+    margin-bottom: 522px;
+    
+}
+
+#about{
+    background: linear-gradient(to right,#d31fa0,#0d7ffa 100%);
+}
+#about h1{
+    font-weight: 800;
+    font-size: 50px;
+    color: white;
+    
+}
+#about p{
+    color:rgb(1, 1, 1);
+   
+}
+#about img{
+    width: 500px;
+    height: 500px;
+    margin-left: 50px;
+}
+#shop{
+    background: #e5e5e5;
+
+}
+#shop h5{
+    font-size: 15px;
+    letter-spacing: 2px;
+    font-weight: 700;
+    color: rgb(255, 0, 153);
+}
+#shop h6{
+    font-size: 20px;
+    color:rgb(27, 189, 27);
+}
+#shop h6 del{
+    color:rgb(183, 15, 15);
+}
+#shop img{
+    width: 200px;
+    height: 200px;
+}
+.card{
+    width: 250px;
+    height:300px;
+    background: #e5e5e5 !important;
+    border:none !important;
+    box-shadow: 15px 20px 20px rgba(0,0,0,.3),inset 4px 4px 10px white;
+    border-radius: 10px !important; 
+    justify-content: center;
+    align-items: center;
+    margin: 20px 60px;
+}
+
+.card:hover{
+    box-shadow: 5px 15px 20px;
+    transition: .2s;
+}
+#product{
+    background:rgb(218, 220, 221);
+}
+#product img{
+    width: 100%;
+    height: 100%;
+}
+ 
+#product img:hover{
+    box-shadow: 5px 15px 20px;
+    transition: .2s;
+}
+#contact{
+    background:linear-gradient(to right,#beb6bc,#0cbe8f 100%);
+    width:100%;
+
+    
+}
+#contact img{
+    width: 85%;
+    height: 42vh;
+}
+#contact h1{
+    font-size: 33px;
+    color:rgb(18, 17, 17);
+    text-decoration:underline;
+    
+}
+#contact ul li{
+    font-size: 20px;
+    color: rgb(157, 25, 40);
+
+}
